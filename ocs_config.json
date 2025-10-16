@@ -1,0 +1,11 @@
+{
+  "contentType": "json",
+  "data": {
+    "data": "{{question}}"
+  },
+  "handler": "return (res)=>res.code === 1 ? res.data.answers : undefined",
+  "method": "POST",
+  "name": "智谱AI学习助手（简短版）",
+  "type": "GM_xmlhttpRequest",
+  "url": "https://ocs-ai-helper.vercel.app/api/"
+}
